@@ -1,0 +1,117 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part A",
+    "submission_date": "2026-03-03"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "provider": "OpenAI"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Verifying that the selected paper meets all Part A constraints, specifically checking if temporal dynamics fits the time-series requirement and if KDD 2009 is a CORE A* venue.",
+      "prompt": "I am considering 'Collaborative Filtering with Temporal Dynamics' by Yehuda Koren from KDD 2009. Does this fit the requirement for an ARIMA/Time-Series variant? Also, is KDD considered a CORE A* venue in the 2009-2012 time window, and is this paper strictly methodological rather than just a survey?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Confirmed that integrating temporal dynamics into latent factor models qualifies as a time-series approach, and verified KDD's A* rank in 2009.",
+      "student_verification": "I checked the CORE 2009 rankings manually to verify KDD rating and confirmed from the abstract that it introduces a novel time-varying bias framework.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-02",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Validating the dataset requirements for reproducing the work in Part B.",
+      "prompt": "The original paper evaluates on the Netflix prize dataset, which is no longer publicly accessible. Are there widely used public datasets like MovieLens that have the necessary timestamped ratings to reproduce these temporal dynamics?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Reassured that standard MovieLens datasets (like 100k or 1M) contain Unix timestamps and are a valid drop-in substitute for testing concept drift.",
+      "student_verification": "I verified the MovieLens 100k README on GroupLens to ensure timestamps are present for every user rating.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Ensuring the accurate extraction of paper metadata for the submission.",
+      "prompt": "Can you double-check the exact author names and the publication link for this 2009 KDD paper on temporal collaborative filtering so I can get my metadata perfectly right?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Provided the correct spelling for Yehuda Koren and the authoritative ACM digital library DOI link.",
+      "student_verification": "I navigated to the ACM DOI link (https://dl.acm.org/doi/10.1145/1557019.1557072) to visually confirm the author and publication details.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 4,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Articulating the justification for choosing this specific paper.",
+      "prompt": "I chose this paper because it bridges classical time-series modeling and latent factor models, addressing concept drift and evolving user preferences over time. How can I formulate this into a concise justification emphasizing why it's a stellar choice?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Helped properly structure the reasoning by highlighting the critical bridge between static item popularity and real-world temporal dynamics.",
+      "student_verification": "I adapted the drafted justification to ensure it clearly reflected my personal academic motivation and aligned with the problem constraints.",
+      "confidence_level": 4
+    },
+    {
+      "interaction_id": 5,
+      "date": "2026-03-03",
+      "tool_name": "ChatGPT",
+      "model": "GPT-4",
+      "purpose": "Establishing the correct structure for the LLM usage disclosure JSON file.",
+      "prompt": "I need to disclose my LLM usage. How should I format a JSON file to declare metadata, prompts, verification methods, and my final student declaration according to strict guidelines?",
+      "llm_response_used": "Yes",
+      "how_it_helped": "Supplied a valid JSON structure that included all required keys (dates, interaction_id, prompts, top_5 list, declarations).",
+      "student_verification": "I populated the generated JSON structure with my specific logs and ran it through a syntax validator.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "I am considering 'Collaborative Filtering with Temporal Dynamics' by Yehuda Koren from KDD 2009. Does this fit the requirement for an ARIMA/Time-Series variant? Also, is KDD considered a CORE A* venue in the 2009-2012 time window, and is this paper strictly methodological rather than just a survey?",
+      "why_important": "This was the foundational prompt that verified the paper strictly met all Part A eligibility rules."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "The original paper evaluates on the Netflix prize dataset, which is no longer publicly accessible. Are there widely used public datasets like MovieLens that have the necessary timestamped ratings to reproduce these temporal dynamics?",
+      "why_important": "This prompt correctly mapped out the feasibility of completing Part B with a standard open dataset (MovieLens)."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 4,
+      "prompt": "I chose this paper because it bridges classical time-series modeling and latent factor models, addressing concept drift and evolving user preferences over time. How can I formulate this into a concise justification emphasizing why it's a stellar choice?",
+      "why_important": "This helped synthesize the scientific reasoning for selecting a temporal dynamics paper instead of a generic stationary model."
+    },
+    {
+      "rank": 4,
+      "interaction_id": 3,
+      "prompt": "Can you double-check the exact author names and the publication link for this 2009 KDD paper on temporal collaborative filtering so I can get my metadata perfectly right?",
+      "why_important": "This prevented metadata errors by assuring the correct author parsing and official DOI URL."
+    },
+    {
+      "rank": 5,
+      "interaction_id": 5,
+      "prompt": "I need to disclose my LLM usage. How should I format a JSON file to declare metadata, prompts, verification methods, and my final student declaration according to strict guidelines?",
+      "why_important": "Ensured the compliance with the transparency rules by properly structuring the final JSON submission."
+    }
+  ],
+  "student declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Part A.",
+    "understanding acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-03"
+  }
+}

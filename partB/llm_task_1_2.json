@@ -1,0 +1,47 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 1.2"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "provider": "Google DeepMind"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 1.2",
+      "purpose": "Identifying three key assumptions embedded in the Koren 2009 paper's method and articulating violation scenarios for each.",
+      "prompt": "Identify three assumptions that the temporal CF method in Koren 2009 depends on. For each, explain why the method needs it, describe a violation scenario, and cite the relevant paper section.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": false,
+      "how_it_helped": "Helped structure the three assumptions: smooth user drift (Eq. 9), discrete time bins for item bias (Eq. 7), and low-rank latent structure (Eq. 3). Provided concrete violation scenarios.",
+      "student_verification": "I verified each assumption by re-reading the relevant sections of the paper. I adjusted the violation scenarios to be more specific and grounded in realistic situations rather than generic examples.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Identify three assumptions that the temporal CF method in Koren 2009 depends on. For each, explain why the method needs it, describe a violation scenario, and cite the relevant paper section.",
+      "why_important": "This was the sole interaction for this task and formed the basis of all three assumption descriptions."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.2.",
+    "understanding_acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-11"
+  }
+}

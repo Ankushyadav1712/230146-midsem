@@ -1,0 +1,14 @@
+{
+  "n_users": 943,
+  "n_items": 1682,
+  "n_bins": 30,
+  "n_factors": 20,
+  "global_mean": 3.579317381512312,
+  "total_days": 215,
+  "bin_size": 7,
+  "beta": 0.4,
+  "learning_rate": 0.005,
+  "regularization": 0.02,
+  "n_epochs": 30,
+  "random_seed": 42
+}

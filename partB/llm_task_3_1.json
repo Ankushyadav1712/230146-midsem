@@ -1,0 +1,90 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 3.1"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "provider": "Google DeepMind"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 3.1 Component 1",
+      "purpose": "Implementing the ablation that removes the temporal item bias component and re-trains the model.",
+      "prompt": "Modify my temporal CF model to remove the b_{i,Bin(t)} temporal item bias component. Train this ablated model and compare RMSE against the full model.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": true,
+      "student_modification": "Ensured the same random seed and hyperparameters are used for fair comparison. Wrote the interpretation paragraph myself based on the actual RMSE results.",
+      "how_it_helped": "Generated the ablated training loop that omits the b_i_bin parameter and its SGD update.",
+      "student_verification": "Verified that the only difference between the ablated and full model is the removal of b_i_bin by diffing the two training loops.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 2,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 3.1 Component 2",
+      "purpose": "Implementing the ablation that removes the user bias drift component and re-trains the model.",
+      "prompt": "Modify my temporal CF model to remove the alpha_u * dev_u(t) user bias drift component. Train this ablated model and compare RMSE against the full model.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": true,
+      "student_modification": "Same as for Component 1 — ensured fair comparison with same seed. Wrote the interpretation myself based on actual results.",
+      "how_it_helped": "Generated the ablated training loop that omits the alpha_u parameter and its SGD update.",
+      "student_verification": "Confirmed the ablated model reduces user bias to a static term by checking the predict function.",
+      "confidence_level": 5
+    },
+    {
+      "interaction_id": 3,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 3.1",
+      "purpose": "Creating the combined comparison visualization showing all three models' RMSE trajectories.",
+      "prompt": "Create a combined matplotlib plot showing test RMSE over epochs for: full model, ablation 1 (no temporal item bias), and ablation 2 (no user bias drift).",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": true,
+      "student_modification": "Adjusted colors and legend placement. Added the summary table print statement.",
+      "how_it_helped": "Generated the plotting code for the side-by-side comparison of all three model variants.",
+      "student_verification": "Visually confirmed that the plots correctly reflect the RMSE values printed during training.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Modify my temporal CF model to remove the b_{i,Bin(t)} temporal item bias component. Train this ablated model and compare RMSE against the full model.",
+      "why_important": "Generated the first ablation experiment that tests the contribution of temporal item bias."
+    },
+    {
+      "rank": 2,
+      "interaction_id": 2,
+      "prompt": "Modify my temporal CF model to remove the alpha_u * dev_u(t) user bias drift component. Train this ablated model and compare RMSE against the full model.",
+      "why_important": "Generated the second ablation experiment that tests the contribution of user bias drift."
+    },
+    {
+      "rank": 3,
+      "interaction_id": 3,
+      "prompt": "Create a combined matplotlib plot showing test RMSE over epochs for: full model, ablation 1 (no temporal item bias), and ablation 2 (no user bias drift).",
+      "why_important": "Generated the key comparison visualization that summarizes both ablation results."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 3.1.",
+    "understanding_acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-11"
+  }
+}

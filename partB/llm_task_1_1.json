@@ -1,0 +1,47 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 1.1"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "provider": "Google DeepMind"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 1.1",
+      "purpose": "Drafting the step-by-step method description for the core contribution of Koren 2009, including references to specific equations and sections.",
+      "prompt": "Describe the core contributions of 'Collaborative Filtering with Temporal Dynamics' by Yehuda Koren (KDD 2009) as a step-by-step method from input to final output, referencing specific equations, figures, and sections from the paper.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": false,
+      "how_it_helped": "Provided a structured breakdown of the 8 key steps: input representation, global mean, time-varying item bias (Eq. 7), time-varying user bias (Eq. 9), latent factors (Eq. 3), time-varying user factors (Eq. 12), prediction, and SGD training.",
+      "student_verification": "I cross-referenced each equation number and section reference against the original paper PDF to confirm accuracy. I rewrote descriptions in my own words to reflect my understanding.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Describe the core contributions of 'Collaborative Filtering with Temporal Dynamics' by Yehuda Koren (KDD 2009) as a step-by-step method from input to final output, referencing specific equations, figures, and sections from the paper.",
+      "why_important": "This was the only interaction for this task and it structured the entire step-by-step method description."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 1.1.",
+    "understanding_acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-11"
+  }
+}

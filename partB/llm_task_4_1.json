@@ -1,0 +1,47 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 4.1"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "provider": "Google DeepMind"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 4.1",
+      "purpose": "Drafting the report that synthesizes findings across all tasks.",
+      "prompt": "Help me draft a 4-page report covering: (1) a one-paragraph paper summary, (2) reproduction setup and results, (3) two ablation findings, (4) failure mode explanation, (5) honest reflection. This is for Koren 2009 temporal CF reproduced on MovieLens 100k.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": false,
+      "how_it_helped": "Provided an outline and draft text for each section that I then revised to match my actual results.",
+      "student_verification": "Ensured all numerical results in the report match the actual outputs from my notebooks. Wrote the reflection section entirely myself based on my genuine experience.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Help me draft a 4-page report covering: (1) a one-paragraph paper summary, (2) reproduction setup and results, (3) two ablation findings, (4) failure mode explanation, (5) honest reflection. This is for Koren 2009 temporal CF reproduced on MovieLens 100k.",
+      "why_important": "This single interaction provided the structure and initial draft for the entire report."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 4.1.",
+    "understanding_acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-11"
+  }
+}

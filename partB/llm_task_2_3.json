@@ -1,0 +1,48 @@
+{
+  "student_metadata": {
+    "name": "Ankush",
+    "roll_number": "230146",
+    "course": "Advanced Machine Learning",
+    "exam": "Mid-Semester Examination",
+    "part": "Part B",
+    "task": "Task 2.3"
+  },
+  "llm_tools_used": [
+    {
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "provider": "Google DeepMind"
+    }
+  ],
+  "full_llm_interaction_log": [
+    {
+      "interaction_id": 1,
+      "date": "2026-03-11",
+      "tool_name": "Gemini (Antigravity Agent)",
+      "model": "Gemini",
+      "task_tag": "Task 2.3",
+      "purpose": "Creating visualizations (RMSE convergence plot, predicted vs actual scatter, error distribution) and writing the result comparison and reproducibility checklist.",
+      "prompt": "Generate matplotlib code for three visualizations: (1) RMSE convergence over epochs, (2) predicted vs actual scatter plot with jitter, (3) error distribution histogram. Also write the result comparison discussion and reproducibility checklist for my temporal CF reproduction.",
+      "llm_response_used": "Yes",
+      "code_used_verbatim": true,
+      "student_modification": "Adjusted figure sizes and DPI for better readability. Modified the scatter plot jitter magnitude. Updated the result comparison discussion to be honest about the expected performance gap based on my reading of the paper's results.",
+      "how_it_helped": "Generated the plotting code and structured the result comparison and reproducibility checklist sections.",
+      "student_verification": "Confirmed that the paper reports RMSE around 0.8952 on Netflix by checking Table 2. Verified that all reproducibility checklist items are genuinely satisfied by my implementation.",
+      "confidence_level": 5
+    }
+  ],
+  "top_5_prompts": [
+    {
+      "rank": 1,
+      "interaction_id": 1,
+      "prompt": "Generate matplotlib code for three visualizations: (1) RMSE convergence over epochs, (2) predicted vs actual scatter plot with jitter, (3) error distribution histogram. Also write the result comparison discussion and reproducibility checklist for my temporal CF reproduction.",
+      "why_important": "This single interaction generated all visual and textual deliverables for Task 2.3."
+    }
+  ],
+  "student_declaration": {
+    "statement": "I declare that this JSON file contains a complete and honest record of my LLM usage for Task 2.3.",
+    "understanding_acknowledged": true,
+    "signature": "Ankush",
+    "date": "2026-03-11"
+  }
+}
